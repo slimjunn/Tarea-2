@@ -2,7 +2,7 @@
 
 ## Integrantes
 Nombre: Juan Jimenez  
-Carnet: XXXXXXXX  
+Carnet: 9490-24-45  
 Participación: 100%
 
 ## Descripción
@@ -23,5 +23,4 @@ Incluye una Interfaz de Línea de Comandos (CLI) interactiva.
 
     python main.py
 
-## Nota
-Agregar como colaborador al usuario: ingVillatoroUMG
+
